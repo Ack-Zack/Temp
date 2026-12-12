@@ -1,0 +1,25 @@
+[project]
+name = "learning-5"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Akram",email = "akramanzakaev001@gmail.com"}
+]
+requires-python = ">=3.13,<3.16"
+dependencies = [
+    "pydantic (>=2.14.4,<3.0.0)",
+    "pygame (>=2.6.1,<3.0.0)",
+    "aiogram (>=3.34.0,<4.0.0)",
+    "requests (==2.34.1)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.2.0,<10.0.0)",
+    "ruff (>=0.17.7,<0.18.0)"
+]
