@@ -4,3 +4,4 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1  
 poetry install --no-root  
 poetry run main.py
+end
